@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VitaBoost - Premium Science-Backed Supplements</title>
+  <meta name="description" content="Clinically-dosed, third-party tested supplements for peak performance. Trusted by 500K+ customers.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;450;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Announcement -->
+  <div class="announce" id="announce">
+    <div class="container announce-inner">
+      <div class="announce-marquee">
+        <span data-i18n="announce">FREE SHIPPING on orders $50+ &nbsp;&bull;&nbsp; Subscribe & Save 20% &nbsp;&bull;&nbsp; 90-Day Money-Back Guarantee</span>
+      </div>
+      <button class="announce-x" id="announceX" aria-label="Close">&times;</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="hdr" id="hdr">
+    <div class="container hdr-inner">
+      <div class="hdr-left">
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+        <a href="#" class="logo"><span class="logo-v">VITA</span><span class="logo-b">BOOST</span></a>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#products" data-i18n="nav_shop">Shop</a>
+        <a href="#goals" data-i18n="nav_goals">Health Goals</a>
+        <a href="#quiz" data-i18n="nav_quiz">Quiz</a>
+        <a href="#science" data-i18n="nav_science">Science</a>
+        <a href="#reviews" data-i18n="nav_reviews">Reviews</a>
+        <a href="#" id="navDash" data-i18n="nav_dash">Dashboard</a>
+      </nav>
+      <div class="hdr-right">
+        <button class="hdr-icon" id="langBtn" aria-label="Language"><span id="langLbl">AR</span></button>
+        <button class="hdr-icon" id="dashBtn" aria-label="Dashboard">
+          <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9.5" cy="6" r="4"/><path d="M2 18c0-4 3.5-7 7.5-7s7.5 3 7.5 7"/></svg>
+        </button>
+        <button class="hdr-icon" id="searchBtn" aria-label="Search">
+          <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8.5" cy="8.5" r="7"/><path d="m15 15 3.5 3.5"/></svg>
+        </button>
+        <button class="hdr-icon" id="compareBtn" aria-label="Compare" style="display:none">
+          <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="5" width="7" height="12" rx="1"/><rect x="11" y="1" width="7" height="16" rx="1"/></svg>
+          <span class="hdr-badge" id="compareBadge">0</span>
+        </button>
+        <button class="hdr-icon cart-trigger" id="cartBtn" aria-label="Cart">
+          <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="hdr-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+    <!-- Search Dropdown -->
+    <div class="search-drop" id="searchDrop">
+      <div class="container">
+        <div class="search-box">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6.5"/><path d="m14 14 3 3"/></svg>
+          <input type="text" id="searchInput" data-i18n-placeholder="search_ph" placeholder="Search supplements, goals, ingredients..." autocomplete="off">
+          <kbd>ESC</kbd>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"><div class="hero-mesh"></div><div class="hero-orb orb1"></div><div class="hero-orb orb2"></div><div class="hero-orb orb3"></div></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-pill" data-i18n="hero_pill"><span class="pill-dot"></span>Clinically Researched Formulas</div>
+        <h1 class="hero-h1" data-i18n="hero_h1">The Future of<br><span class="grad-text">Nutrition</span> is Here</h1>
+        <p class="hero-p" data-i18n="hero_p">Precision-dosed supplements backed by clinical research, third-party verified, and trusted by over 500,000 people worldwide.</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-hero">Shop Best Sellers <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10m-4-4 4 4-4 4"/></svg></a>
+          <a href="#quiz" class="btn btn-glass" data-i18n="hero_quiz">Take the Quiz</a>
+        </div>
+        <div class="hero-proof">
+          <div class="hero-avatars"><span style="background:#0B6E4F">S</span><span style="background:#D4A017">J</span><span style="background:#6C63FF">M</span><span style="background:#14A76C">A</span></div>
+          <div class="hero-proof-text">
+            <div class="proof-stars">&#9733;&#9733;&#9733;&#9733;&#9733; <strong>4.9</strong></div>
+            <span data-i18n="hero_proof">from 12,000+ verified reviews</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card-stack">
+          <div class="h-card hc1"><span class="hc-icon">&#9889;</span><span class="hc-label">Energy</span><span class="hc-val">+40%</span></div>
+          <div class="h-card hc2"><span class="hc-icon">&#128170;</span><span class="hc-label">Strength</span><span class="hc-val">+28%</span></div>
+          <div class="h-card hc3"><span class="hc-icon">&#128150;</span><span class="hc-label">Wellness</span><span class="hc-val">+35%</span></div>
+          <div class="hero-bottle">&#129522;</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Strip -->
+  <section class="trust-strip">
+    <div class="container trust-row">
+      <div class="trust-badge"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M11 21s7.5-3.5 7.5-9.5V5L11 2 3.5 5v6.5C3.5 17.5 11 21 11 21z"/><path d="m8 11 2 2 4-4"/></svg><div><strong data-i18n="t1">Third-Party Tested</strong><span data-i18n="t1d">NSF Certified</span></div></div>
+      <div class="trust-badge"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M11 1 1 6l10 5 10-5-10-5z"/><path d="M1 16l10 5 10-5M1 11l10 5 10-5"/></svg><div><strong data-i18n="t2">GMP Certified</strong><span data-i18n="t2d">FDA Registered</span></div></div>
+      <div class="trust-badge"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="9.5"/><path d="m8 11 2 2 4-4"/></svg><div><strong data-i18n="t3">Clean Label</strong><span data-i18n="t3d">Zero fillers or dyes</span></div></div>
+      <div class="trust-badge"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="13" height="11" rx="1"/><path d="M14 8h4l3 3v3h-7V8z"/><circle cx="5" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><div><strong data-i18n="t4">Free Shipping</strong><span data-i18n="t4d">Orders over $50</span></div></div>
+      <div class="trust-badge"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 11c0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10-10 10S1 16.5 1 11z"/><path d="m8 11 2 2 4-4"/></svg><div><strong data-i18n="t5">90-Day Guarantee</strong><span data-i18n="t5d">Full money back</span></div></div>
+    </div>
+  </section>
+
+  <!-- Health Goals -->
+  <section class="goals-section" id="goals">
+    <div class="container">
+      <div class="sec-hdr"><span class="sec-tag" data-i18n="goals_tag">HEALTH GOALS</span><h2 class="sec-title" data-i18n="goals_title">What Are You Optimizing For?</h2><p class="sec-sub" data-i18n="goals_sub">Select a goal and we'll show you the best supplements to get there.</p></div>
+      <div class="goals-grid" id="goalsGrid">
+        <button class="goal-card active" data-category="all"><div class="goal-icon">&#10024;</div><h3 data-i18n="g_all">All Products</h3><span class="goal-ct" data-gcount="all"></span></button>
+        <button class="goal-card" data-category="protein"><div class="goal-icon">&#128170;</div><h3 data-i18n="g_protein">Muscle & Strength</h3><span class="goal-ct" data-gcount="protein"></span></button>
+        <button class="goal-card" data-category="vitamins"><div class="goal-icon">&#9752;&#65039;</div><h3 data-i18n="g_vitamins">Daily Nutrition</h3><span class="goal-ct" data-gcount="vitamins"></span></button>
+        <button class="goal-card" data-category="pre-workout"><div class="goal-icon">&#9889;</div><h3 data-i18n="g_pre">Energy & Focus</h3><span class="goal-ct" data-gcount="pre-workout"></span></button>
+        <button class="goal-card" data-category="wellness"><div class="goal-icon">&#128156;</div><h3 data-i18n="g_well">Stress & Sleep</h3><span class="goal-ct" data-gcount="wellness"></span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products-sec" id="products">
+    <div class="container">
+      <div class="sec-hdr"><span class="sec-tag" data-i18n="p_tag">SHOP</span><h2 class="sec-title" data-i18n="p_title">Best Sellers</h2></div>
+      <div class="filter-bar" id="filterBar">
+        <div class="filter-pills">
+          <button class="fpill active" data-sort="featured" data-i18n="f_feat">Featured</button>
+          <button class="fpill" data-sort="price-low" data-i18n="f_plow">Price: Low</button>
+          <button class="fpill" data-sort="price-high" data-i18n="f_phi">Price: High</button>
+          <button class="fpill" data-sort="rating" data-i18n="f_rate">Top Rated</button>
+          <button class="fpill" data-sort="reviews" data-i18n="f_rev">Most Reviewed</button>
+        </div>
+        <button class="compare-toggle" id="compareToggle" data-i18n="compare_btn">Compare Products</button>
+      </div>
+      <div class="pgrid" id="pGrid"></div>
+    </div>
+  </section>
+
+  <!-- Comparison Drawer -->
+  <div class="compare-drawer" id="compareDrawer">
+    <div class="container compare-inner">
+      <div class="compare-slots" id="compareSlots"></div>
+      <button class="btn btn-hero btn-sm" id="compareNow" data-i18n="compare_now">Compare Now</button>
+    </div>
+  </div>
+
+  <!-- Comparison Modal -->
+  <div class="modal-bg" id="compareBg"></div>
+  <div class="compare-modal" id="compareModal">
+    <div class="cm-hdr"><h3 data-i18n="compare_title">Product Comparison</h3><button class="cm-x" id="compareClose">&times;</button></div>
+    <div class="cm-body" id="compareBody"></div>
+  </div>
+
+  <!-- Subscribe & Save -->
+  <section class="sub-sec">
+    <div class="container sub-grid">
+      <div class="sub-text">
+        <span class="sec-tag light" data-i18n="sub_tag">SUBSCRIBE & SAVE</span>
+        <h2 data-i18n="sub_h2">Never Run Out. Always Save.</h2>
+        <p data-i18n="sub_p">Choose your delivery frequency, save up to 25%, and get free shipping on every order. Modify, skip, or cancel anytime.</p>
+        <div class="sub-perks">
+          <div class="sub-perk"><span>&#10003;</span><span data-i18n="sp1">Up to 25% off every order</span></div>
+          <div class="sub-perk"><span>&#10003;</span><span data-i18n="sp2">Free shipping, always</span></div>
+          <div class="sub-perk"><span>&#10003;</span><span data-i18n="sp3">Priority customer support</span></div>
+          <div class="sub-perk"><span>&#10003;</span><span data-i18n="sp4">Cancel or skip anytime</span></div>
+        </div>
+      </div>
+      <div class="sub-plans">
+        <div class="sub-plan" data-discount="15"><div class="sp-head"><span data-i18n="plan1">Every 60 Days</span></div><div class="sp-discount">15% OFF</div><div class="sp-price"><s>$49.99</s>$42.49<small>/delivery</small></div></div>
+        <div class="sub-plan popular" data-discount="20"><div class="sp-pop" data-i18n="sp_pop">Most Popular</div><div class="sp-head"><span data-i18n="plan2">Every 30 Days</span></div><div class="sp-discount">20% OFF</div><div class="sp-price"><s>$49.99</s>$39.99<small>/mo</small></div><div class="sp-save" data-i18n="sp_save">Save $120/year</div></div>
+        <div class="sub-plan" data-discount="25"><div class="sp-head"><span data-i18n="plan3">Every 14 Days</span></div><div class="sp-discount">25% OFF</div><div class="sp-price"><s>$49.99</s>$37.49<small>/delivery</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Quiz -->
+  <section class="quiz-sec" id="quiz">
+    <div class="container">
+      <div class="quiz-card" id="quizCard">
+        <div class="quiz-intro" id="qIntro">
+          <div class="qi-badge">&#129302; AI-Powered</div>
+          <h2 data-i18n="q_h2">Find Your Perfect Stack</h2>
+          <p data-i18n="q_p">Our AI analyzes your goals, lifestyle, and needs to recommend a personalized supplement protocol in 60 seconds.</p>
+          <button class="btn btn-hero btn-lg" id="qStart" data-i18n="q_start">Start My Analysis</button>
+          <div class="qi-stats"><span>&#128100; 127,493 quizzes taken</span><span>&#9733; 4.8 avg satisfaction</span></div>
+        </div>
+        <div class="quiz-flow" id="qFlow" style="display:none">
+          <div class="qf-progress"><div class="qf-bar" id="qBar"></div></div>
+          <div class="qf-step" id="qStep"></div>
+          <div class="qf-nav"><button class="btn btn-ghost" id="qBack" style="visibility:hidden" data-i18n="q_back">Back</button><div class="qf-dots" id="qDots"></div><button class="btn btn-hero" id="qNext" data-i18n="q_next">Continue</button></div>
+        </div>
+        <div class="quiz-loading" id="qLoading" style="display:none">
+          <div class="ql-spinner"></div>
+          <h3 data-i18n="q_analyzing">Analyzing your profile...</h3>
+          <p data-i18n="q_wait">Our AI is matching you with the perfect supplements</p>
+        </div>
+        <div class="quiz-results" id="qResults" style="display:none"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ingredients / Transparency -->
+  <section class="trans-sec" id="science">
+    <div class="container">
+      <div class="sec-hdr"><span class="sec-tag" data-i18n="sci_tag">TRANSPARENCY</span><h2 class="sec-title" data-i18n="sci_h2">The VitaBoost Standard</h2><p class="sec-sub" data-i18n="sci_sub">Every step of our process is designed for maximum efficacy and complete transparency.</p></div>
+      <div class="trans-timeline">
+        <div class="trans-step"><div class="ts-num">01</div><div class="ts-body"><h3 data-i18n="s1">Research-Driven Sourcing</h3><p data-i18n="s1d">We identify the most bioavailable forms of each ingredient through systematic literature review of clinical trials.</p></div></div>
+        <div class="trans-step"><div class="ts-num">02</div><div class="ts-body"><h3 data-i18n="s2">Clinical Dosing</h3><p data-i18n="s2d">Every ingredient is dosed at the exact amounts shown effective in peer-reviewed studies. No fairy-dusting.</p></div></div>
+        <div class="trans-step"><div class="ts-num">03</div><div class="ts-body"><h3 data-i18n="s3">Third-Party Verification</h3><p data-i18n="s3d">Each batch is independently tested by NSF International for purity, potency, and banned substance screening.</p></div></div>
+        <div class="trans-step"><div class="ts-num">04</div><div class="ts-body"><h3 data-i18n="s4">Full Label Transparency</h3><p data-i18n="s4d">No proprietary blends. Every ingredient and its exact dose is listed on the label. See exactly what you're taking.</p></div></div>
+      </div>
+      <div class="cert-row">
+        <div class="cert"><strong>NSF</strong><span>Certified</span></div>
+        <div class="cert"><strong>GMP</strong><span>Compliant</span></div>
+        <div class="cert"><strong>FDA</strong><span>Registered</span></div>
+        <div class="cert"><strong>ISO</strong><span>17025</span></div>
+        <div class="cert"><strong>USDA</strong><span>Organic</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="rev-sec" id="reviews">
+    <div class="container">
+      <div class="sec-hdr"><span class="sec-tag" data-i18n="r_tag">REVIEWS</span><h2 class="sec-title" data-i18n="r_h2">Trusted by 500,000+</h2>
+        <div class="rev-agg"><span class="rev-big-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><strong>4.9/5</strong><span data-i18n="r_count">from 12,847 reviews</span></div>
+      </div>
+      <div class="rev-grid" id="revGrid"></div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="nl-sec">
+    <div class="container"><div class="nl-card">
+      <h2 data-i18n="nl_h2">Get 15% Off Your First Order</h2>
+      <p data-i18n="nl_p">Join 500,000+ and get science-backed tips, early access, and exclusive offers.</p>
+      <form class="nl-form" id="nlForm"><input type="email" data-i18n-placeholder="nl_ph" placeholder="you@example.com" required><button class="btn btn-hero" data-i18n="nl_btn">Claim 15% Off</button></form>
+      <span class="nl-note" data-i18n="nl_note">No spam. Unsubscribe anytime.</span>
+    </div></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="ftr">
+    <div class="container">
+      <div class="ftr-grid">
+        <div class="ftr-brand"><a href="#" class="logo"><span class="logo-v">VITA</span><span class="logo-b">BOOST</span></a><p data-i18n="ftr_tag">Premium, science-backed supplements trusted by 500,000+ customers worldwide.</p>
+          <div class="ftr-socials"><a href="#">IG</a><a href="#">TW</a><a href="#">YT</a><a href="#">TK</a></div>
+        </div>
+        <div class="ftr-col"><h4 data-i18n="fc_shop">Shop</h4><a href="#" data-i18n="g_all">All Products</a><a href="#" data-i18n="g_protein">Muscle & Strength</a><a href="#" data-i18n="g_vitamins">Daily Nutrition</a><a href="#" data-i18n="g_well">Stress & Sleep</a></div>
+        <div class="ftr-col"><h4 data-i18n="fc_co">Company</h4><a href="#science" data-i18n="nav_science">Science</a><a href="#reviews" data-i18n="nav_reviews">Reviews</a><a href="#" data-i18n="fc_blog">Blog</a><a href="#" data-i18n="fc_careers">Careers</a></div>
+        <div class="ftr-col"><h4 data-i18n="fc_help">Support</h4><a href="#" data-i18n="fc_faq">FAQ</a><a href="#" data-i18n="fc_ship">Shipping & Returns</a><a href="#" data-i18n="fc_contact">Contact</a><a href="#" data-i18n="fc_track">Track Order</a></div>
+      </div>
+      <div class="ftr-btm"><p>&copy; 2026 VitaBoost Inc. All rights reserved.</p><div class="ftr-pay"><span>VISA</span><span>MC</span><span>AMEX</span><span>APPLEPAY</span></div></div>
+    </div>
+  </footer>
+
+  <!-- Dashboard Modal -->
+  <div class="modal-bg" id="dashBg"></div>
+  <div class="dash-modal" id="dashModal">
+    <button class="dash-close" id="dashClose">&times;</button>
+    <div class="dash-inner">
+      <!-- Profile Header -->
+      <div class="dash-profile">
+        <div class="dash-avatar" id="dashAvatar">V</div>
+        <div class="dash-profile-info">
+          <h2 class="dash-name" id="dashName" data-i18n="dash_guest">VitaBoost Member</h2>
+          <span class="dash-member" data-i18n="dash_member">Premium Member</span>
+        </div>
+        <button class="btn btn-outline btn-sm" id="dashEditBtn" data-i18n="dash_edit">Edit Profile</button>
+      </div>
+
+      <!-- Profile Edit Form (hidden by default) -->
+      <div class="dash-edit-form" id="dashEditForm" style="display:none">
+        <h3 data-i18n="dash_edit_title">Edit Profile</h3>
+        <div class="dash-form-grid">
+          <div class="dash-field"><label data-i18n="dash_name_label">Name</label><input type="text" id="dashNameInput" placeholder="Your name"></div>
+          <div class="dash-field"><label data-i18n="dash_email_label">Email</label><input type="email" id="dashEmailInput" placeholder="you@example.com"></div>
+        </div>
+        <div class="dash-form-actions">
+          <button class="btn btn-hero btn-sm" id="dashSaveBtn" data-i18n="dash_save">Save</button>
+          <button class="btn btn-ghost btn-sm" id="dashCancelBtn" data-i18n="dash_cancel">Cancel</button>
+        </div>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="dash-stats">
+        <div class="dash-stat"><span class="ds-val" id="dsOrders">0</span><span class="ds-label" data-i18n="dash_orders">Orders</span></div>
+        <div class="dash-stat"><span class="ds-val" id="dsSaved">$0</span><span class="ds-label" data-i18n="dash_saved">Total Saved</span></div>
+        <div class="dash-stat"><span class="ds-val" id="dsWish">0</span><span class="ds-label" data-i18n="dash_wishlist">Wishlist</span></div>
+        <div class="dash-stat"><span class="ds-val" id="dsPoints">0</span><span class="ds-label" data-i18n="dash_points">Points</span></div>
+      </div>
+
+      <!-- Tab Navigation -->
+      <div class="dash-tabs">
+        <button class="dash-tab active" data-dtab="overview" data-i18n="dash_tab_overview">Overview</button>
+        <button class="dash-tab" data-dtab="orders" data-i18n="dash_tab_orders">Orders</button>
+        <button class="dash-tab" data-dtab="subscription" data-i18n="dash_tab_sub">Subscription</button>
+        <button class="dash-tab" data-dtab="wishlist" data-i18n="dash_tab_wish">Wishlist</button>
+        <button class="dash-tab" data-dtab="health" data-i18n="dash_tab_health">Health Profile</button>
+      </div>
+
+      <!-- Tab Content -->
+      <div class="dash-content" id="dashContent"></div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-bg" id="cartBg"></div>
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-hdr"><h3 data-i18n="cart_h">Shopping Cart</h3><button class="drawer-x" id="cartX"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4 4 14M4 4l10 10"/></svg></button></div>
+    <div class="drawer-ship" id="shipBar"><div class="ship-track"><div class="ship-fill" id="shipFill"></div></div><span id="shipTxt"></span></div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-ftr" id="cartFtr" style="display:none">
+      <div class="cart-tot"><span data-i18n="cart_sub">Subtotal</span><span id="cartTot">$0</span></div>
+      <span class="cart-note" data-i18n="cart_note">Shipping & taxes at checkout</span>
+      <button class="btn btn-hero btn-block" id="checkoutBtn" data-i18n="cart_co">Checkout</button>
+      <a href="#products" class="cart-cont" onclick="closeCart()" data-i18n="cart_cont">Continue Shopping</a>
+    </div>
+  </aside>
+
+  <!-- Quick View -->
+  <div class="modal-bg" id="qvBg"></div>
+  <div class="qv-modal" id="qvModal"><button class="qv-x" id="qvX">&times;</button><div id="qvContent"></div></div>
+
+  <!-- Sticky CTA -->
+  <div class="sticky-cta" id="stickyCta" style="display:none">
+    <div class="container sticky-inner">
+      <div class="sticky-product" id="stickyProduct"></div>
+      <div class="sticky-actions">
+        <span class="sticky-price" id="stickyPrice"></span>
+        <button class="btn btn-hero btn-sm" id="stickyAdd" data-i18n="add_cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-wrap" id="toastWrap"></div>
+
+  <!-- Back to Top -->
+  <button class="btt" id="btt" aria-label="Top"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 11 9 6 4 11"/></svg></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
